@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Database
+database/
+
+# Outputs
+outputs/
+
+# Extracted frames
+extracted_frames/
+
+# Cache
+processed_frames.txt
+processed_videos.txt
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
